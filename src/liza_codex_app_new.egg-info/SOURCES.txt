@@ -1,0 +1,11 @@
+pyproject.toml
+src/liza_codex_app_new/__init__.py
+src/liza_codex_app_new/__main__.py
+src/liza_codex_app_new/app.py
+src/liza_codex_app_new.egg-info/PKG-INFO
+src/liza_codex_app_new.egg-info/SOURCES.txt
+src/liza_codex_app_new.egg-info/dependency_links.txt
+src/liza_codex_app_new.egg-info/entry_points.txt
+src/liza_codex_app_new.egg-info/requires.txt
+src/liza_codex_app_new.egg-info/top_level.txt
+tests/test_app.py
