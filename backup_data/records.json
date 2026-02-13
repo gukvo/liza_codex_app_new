@@ -1,0 +1,218 @@
+[
+  {
+    "id": "3402c7b5",
+    "created_at": "2026-02-11 14:14:00 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-XV-058110",
+    "problem_ids": [
+      "damaged_cable",
+      "cable_jacket_aged",
+      "exposed_conductors"
+    ],
+    "problems": [
+      "Cable / Wiring / Termination | Cable insulation damaged / Повреждена изоляция жил",
+      "Cable / Wiring / Termination | Cable jacket cracked / aged / Трещины/старение внешней оболочки кабеля",
+      "Cable / Wiring / Termination | Exposed conductors / Оголенные жилы"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_141400_4c7a2dfd_IMG_6091.JPG",
+      "20260211_141400_4d212ddd_IMG_6092.JPG",
+      "20260211_141400_581e61b3_IMG_6093.JPG"
+    ]
+  },
+  {
+    "id": "91d2387b",
+    "created_at": "2026-02-11 14:20:04 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-JB-MDN-917",
+    "problem_ids": [
+      "missing_tag_plate"
+    ],
+    "problems": [
+      "Identification / Documentation | Missing tag plate / Отсутствует бирка (тэг)"
+    ],
+    "additional_info": "Junction box",
+    "photo_files": [
+      "20260211_142004_2990bc08_IMG_6094.JPG",
+      "20260211_142004_04f54e5d_IMG_6095.JPG"
+    ]
+  },
+  {
+    "id": "3235ecfd",
+    "created_at": "2026-02-11 14:31:03 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-TCV-058159",
+    "problem_ids": [
+      "wrong_tag_plate",
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Wrong tag plate (mismatched tag) / Неправильная бирка (не совпадает тэг)",
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_143103_285e0355_IMG_6096.JPG",
+      "20260211_143103_86c74292_IMG_6097.JPG",
+      "20260211_143103_24cd7861_IMG_6098.JPG"
+    ]
+  },
+  {
+    "id": "6575a4a0",
+    "created_at": "2026-02-11 14:32:40 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-TCV-058162B",
+    "problem_ids": [
+      "missing_tag_plate",
+      "wrong_tag_plate",
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Missing tag plate / Отсутствует бирка (тэг)",
+      "Identification / Documentation | Wrong tag plate (mismatched tag) / Неправильная бирка (не совпадает тэг)",
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_143239_375b4278_IMG_6099.JPG",
+      "20260211_143239_9cc6e902_IMG_6100.JPG"
+    ]
+  },
+  {
+    "id": "a979872f",
+    "created_at": "2026-02-11 14:35:32 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-TCV-058162A",
+    "problem_ids": [
+      "illegible_tag",
+      "broken_gland"
+    ],
+    "problems": [
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена",
+      "Glands / Entries / Junction Boxes | Damaged cable gland / Сломана кабельная [gland] (гермоввод)"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_143532_8b082f90_IMG_6101.JPG",
+      "20260211_143532_bff71536_IMG_6102.JPG"
+    ]
+  },
+  {
+    "id": "6ee16ed5",
+    "created_at": "2026-02-11 14:58:32 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-PCV-058136",
+    "problem_ids": [
+      "wrong_tag_plate",
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Wrong tag plate (mismatched tag) / Неправильная бирка (не совпадает тэг)",
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "Не совпадает таговый номер: на металлической бирке указано 271-TCV-058136, а должно быть 271-PCV-058136. / The tag number does not match: the metal tag plate shows 271-TCV-058136, but it should be 271-PCV-058136.",
+    "photo_files": [
+      "20260211_145832_731252b4_IMG_6097.JPG",
+      "20260211_145832_f85a9564_IMG_6098.JPG"
+    ]
+  },
+  {
+    "id": "ee1de9fa",
+    "created_at": "2026-02-11 15:01:30 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-JB-MDN-902",
+    "problem_ids": [
+      "missing_tag_plate",
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Missing tag plate / Отсутствует бирка (тэг)",
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "Junction Box",
+    "photo_files": [
+      "20260211_150130_e999d94d_IMG_6104.JPG",
+      "20260211_150130_875a4b89_IMG_6105.JPG",
+      "20260211_150130_153759ce_IMG_6106.JPG"
+    ]
+  },
+  {
+    "id": "c70924e2",
+    "created_at": "2026-02-11 15:03:28 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-UX-058101A",
+    "problem_ids": [
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_150328_20cc71fc_IMG_6107.JPG",
+      "20260211_150328_9b88a95e_IMG_6108.JPG",
+      "20260211_150328_cd876981_IMG_6109.JPG"
+    ]
+  },
+  {
+    "id": "6fb53932",
+    "created_at": "2026-02-11 15:04:40 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-UX-058101B",
+    "problem_ids": [
+      "missing_tag_plate"
+    ],
+    "problems": [
+      "Identification / Documentation | Missing tag plate / Отсутствует бирка (тэг)"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_150440_6c5993fa_IMG_6109.JPG"
+    ]
+  },
+  {
+    "id": "424d4ed6",
+    "created_at": "2026-02-11 15:06:35 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-TT-058157",
+    "problem_ids": [
+      "missing_tag_plate"
+    ],
+    "problems": [
+      "Identification / Documentation | Missing tag plate / Отсутствует бирка (тэг)"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260211_150635_9716fb95_IMG_6110.JPG",
+      "20260211_150635_a1e852c9_IMG_6111.JPG"
+    ]
+  },
+  {
+    "id": "5aaa55ba",
+    "created_at": "2026-02-13 13:13:09 UTC",
+    "location_tag": "GB090-271-0581",
+    "equipment_unit": "U-27102-K01",
+    "equipment_tag": "271-PCV-058136",
+    "problem_ids": [
+      "illegible_tag"
+    ],
+    "problems": [
+      "Identification / Documentation | Illegible tag / damaged nameplate / Бирка не читается / табличка повреждена"
+    ],
+    "additional_info": "",
+    "photo_files": [
+      "20260213_131309_76b754de_Screenshot_2025-12-14_162358.png"
+    ]
+  }
+]
