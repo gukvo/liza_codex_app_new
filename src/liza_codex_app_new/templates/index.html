@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Punch List Recorder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main class="layout">
+      <header class="hero">
+        <p class="eyebrow">Windows Web UI</p>
+        <h1>Punch List Recorder</h1>
+        <p class="subtitle">
+          Пошаговая фиксация проблем КИПиА, общий отчет и экспорт CSV/PDF.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>1) Новая запись (сессия)</h2>
+          <span class="hint" id="step-indicator"></span>
+        </div>
+        <form id="record-form">
+          <section class="step" data-step="1">
+            <h3>Шаг 1: Выберите оборудование</h3>
+            <label class="field">
+              <span>Какое оборудование?</span>
+              <select id="equipment-unit" name="equipment_unit"></select>
+            </label>
+          </section>
+
+          <section class="step" data-step="2">
+            <h3>Шаг 2: Фото оборудования</h3>
+            <label class="field">
+              <span>Сделайте 1-4 фото</span>
+              <input id="photos" name="photos" type="file" accept="image/*" capture="environment" multiple />
+            </label>
+            <p class="muted">Можно выбрать до 4 файлов.</p>
+            <div id="photo-preview" class="photo-preview"></div>
+          </section>
+
+          <section class="step" data-step="3">
+            <h3>Шаг 3: Tag прибора/датчика</h3>
+            <label class="field">
+              <span>Выберите tag из списка</span>
+              <input
+                id="equipment-tag"
+                name="equipment_tag"
+                type="text"
+                list="equipment-tag-list"
+                autocomplete="off"
+                placeholder="Начните вводить tag..."
+              />
+              <datalist id="equipment-tag-list"></datalist>
+            </label>
+            <label class="checkbox">
+              <input id="equipment-unknown" type="checkbox" />
+              <span>Unknown / Неизвестно</span>
+            </label>
+            <label id="unknown-tag-field" class="field" hidden>
+              <span>Введите tag вручную (если известен)</span>
+              <input
+                id="unknown-tag-manual"
+                name="unknown_tag_text"
+                type="text"
+                autocomplete="off"
+                placeholder="Например: 271-LT-058101"
+              />
+            </label>
+          </section>
+
+          <section class="step" data-step="4">
+            <h3>Шаг 4: Список проблем (EN / RU)</h3>
+            <div id="problem-list" class="problem-list"></div>
+          </section>
+
+          <section class="step" data-step="5">
+            <h3>Шаг 5: Дополнительная информация</h3>
+            <label class="field">
+              <span>Комментарий</span>
+              <textarea
+                id="additional-info"
+                name="additional_info"
+                rows="4"
+                placeholder="Что еще важно указать..."
+              ></textarea>
+            </label>
+          </section>
+
+          <section class="step" data-step="6">
+            <h3>Шаг 6: Проверка и сохранение</h3>
+            <ul id="review-list" class="review-list"></ul>
+            <p class="muted">После сохранения запись добавится в отчет, и можно начать новую сессию.</p>
+          </section>
+
+          <div class="wizard-actions">
+            <button id="back-btn" type="button">Назад</button>
+            <button id="next-btn" type="button">Далее</button>
+            <button id="save-btn" type="submit" class="primary">Сохранить</button>
+          </div>
+          <p id="form-message" class="message"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>2) Отчет</h2>
+          <div class="actions">
+            <button id="refresh-table-btn" type="button">Обновить таблицу</button>
+            <button id="clear-table-btn" type="button" class="danger-outline">Очистить таблицу</button>
+            <a class="button-link" href="/download/report.csv">Скачать CSV</a>
+            <a class="button-link" href="/download/report.pdf">Скачать PDF</a>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Дата</th>
+                <th>Location tag</th>
+                <th>Оборудование</th>
+                <th>Tag датчика/прибора</th>
+                <th>Описание проблемы</th>
+                <th>Доп. информация</th>
+                <th>Фото</th>
+                <th>Действие</th>
+              </tr>
+            </thead>
+            <tbody id="records-body"></tbody>
+          </table>
+        </div>
+        <div class="table-pager">
+          <button id="records-prev-btn" type="button">Назад</button>
+          <span id="records-page-info" class="muted"></span>
+          <button id="records-next-btn" type="button">Далее</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>

@@ -1,8 +1,11 @@
 Metadata-Version: 2.4
 Name: liza_codex_app_new
 Version: 0.1.0
-Summary: Minimal CLI app scaffold
+Summary: Punch list recorder web app
 Requires-Python: >=3.10
+Requires-Dist: flask<4,>=3.0
+Requires-Dist: reportlab<5,>=4.0
+Requires-Dist: pillow<12,>=10.0
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"
 Requires-Dist: ruff; extra == "dev"

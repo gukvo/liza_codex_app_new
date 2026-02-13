@@ -1,3 +1,6 @@
+flask<4,>=3.0
+reportlab<5,>=4.0
+pillow<12,>=10.0
 
 [dev]
 pytest

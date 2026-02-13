@@ -5,8 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "liza_codex_app_new"
 version = "0.1.0"
-description = "Minimal CLI app scaffold"
+description = "Punch list recorder web app"
 requires-python = ">=3.10"
+dependencies = [
+  "flask>=3.0,<4",
+  "reportlab>=4.0,<5",
+  "pillow>=10.0,<12",
+]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
@@ -19,8 +24,12 @@ testpaths = ["tests"]
 addopts = "-q"
 
 [tool.ruff]
-line-length = 100
+line-length = 120
 target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.setuptools.package-data]
+"liza_codex_app_new" = ["templates/*.html", "static/*.css", "static/*.js"]

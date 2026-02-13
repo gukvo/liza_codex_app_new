@@ -1,6 +1,14 @@
+
 .venv/
+
 __pycache__/
+
 *.pyc
+
 out/
+
 .env
+
 .DS_Store
+
+.data/

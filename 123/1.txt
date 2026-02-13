@@ -1,0 +1,1561 @@
+Functional loc. GB090-271-0581
+Description     REFRIGERATOR PACKAGE FOR GTG
+
+X GB090-271-0581                           REFRIGERATOR PACKAGE FOR GTG
+   |
+   |--    GB090-271-0581-EARTHING                  PH2 EARTH SYS TIC AREA
+   |   |
+   |   |---   271-EEB-607                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-608                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-611                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-612                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-613                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-614                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-615                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-621                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-622                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-623                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-624                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-625                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-631                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-632                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-633                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-634                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-635                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-641                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-642                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-643                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-644                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-650                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-651                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-652                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-653                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-654                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-655                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EEB-656                              BAR EARTH ELEC,TIC PKG
+   |   |---   271-EP-601                               ROD EARTH ELEC,TIC PKG
+   |   |---   271-EP-602                               ROD EARTH ELEC,TIC PKG
+   |   |---   271-EP-603                               ROD EARTH ELEC,TIC PKG
+   |   |---   271-EP-604                               ROD EARTH ELEC,TIC PKG
+   |   |---   271-EP-605                               ROD EARTH ELEC,TIC PKG
+   |   |---   271-EP-606                               ROD EARTH ELEC,TIC PKG
+   |
+   |--    T-27102                                  TANK, THERMAL ENERGY STORAGE FOR GTG
+   |   |
+   |   |---   271-LT-058101                            TMTR LVL,THRML ENERGY STOR TK
+   |   |---   271-LT-058102                            TMTR LVL,THRML ENERGY STOR TK
+   |   |--    271-TT-058101                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058101                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058102                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058102                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058103                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058103                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058104                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058104                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058105                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058105                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058106                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058106                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058107                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058107                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058108                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058108                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058109                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058109                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058110                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058110                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058111                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058111                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058112                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058112                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058113                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058113                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058114                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058114                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058115                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058115                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058116                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058116                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058117                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058117                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058118                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058118                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058119                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058119                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058120                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058120                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058121                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058121                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058122                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058122                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058123                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058123                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058124                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058124                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058125                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058125                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058126                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058126                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |--    271-TT-058127                            TMTR TEMP,THRML ENERGY STOR TK
+   |   |   |
+   |   |   |---   271-TE-058127                            ELEM TEMP,TEMP TMTR
+   |   |
+   |   |---   271-VG-0291                              VLV GATE 3",ISOL,HOT WTR TK
+   |   |---   271-VG-0293                              VLV GATE 4",DRN,HOT WTR TK
+   |   |---   271-VG-0294                              VLV GATE 4",DRN,HOT WTR TK
+   |   |---   271-VU-1001                              VLV BFLY,ISOL,OUTLT,THRML ENERGY STOR TK
+   |   |---   271-VU-1002                              VLV BFLY,ISOL,OUTLT,THRML ENERGY STOR TK
+   |
+   |--    U-27102                                  REFGN PKG FOR GTG
+       |
+       |---   271-MOVEN-001                            DISTR PNL ELEC,MOV PW PNL,TIC
+       |--    271-SP-58175                             COUP CORR,REFGN PKG
+       |   |
+       |   |---   271-AE-058101                            PROBE CORR,CORR COUP
+       |
+       |--    271-SP-58176                             COUP CORR,REFGN PKG
+       |   |
+       |   |---   271-AE-058102                            PROBE CORR,CORR COUP
+       |
+       |--    271-TT-058181                            TMTR TEMP,REFGN PKG
+       |   |
+       |   |---   271-TE-058181                            ELEM TEMP,TEMP TMTR
+       |   |---   271-TW-058181                            THRMWL,TEMP TMTR
+       |
+       |---   271-VG-0296                              VLV GATE 6",ISOL,STRT-UP&FLSHG,REFGN PKG
+       |--    U-27102-CONTAINER                        ELECTRICAL CONTAINER,REFGN PKG FOR GTG
+       |   |
+       |   |---   271-D-UCP-200                            PLC PANEL AUXILIARES
+       |   |--    271-DB-201                               DISTR BRD,AC SUB-UPS,400/230V,TIC PKG
+       |   |   |
+       |   |   |---   271-DB-201-S01                           CIRC BRK,INCOMER 1
+       |   |   |---   271-DB-201-S02                           CIRC BRK,INCOMER 2
+       |   |   |---   271-DB-201-S03                           CIRC BRK,MCC CONTR CIRC 1
+       |   |   |---   271-DB-201-S04                           CIRC BRK,MCC CONTR CIRC 2
+       |   |   |---   271-DB-201-S05                           CIRC BRK,UCP PWR SUPPL 1
+       |   |   |---   271-DB-201-S06                           CIRC BRK,UCP PWR SUPPL 2
+       |   |   |---   271-DB-201-S07                           CIRC BRK,FIRE FIGHTING SYS PWR SUPPL
+       |   |   |---   271-DB-201-S08                           CIRC BRK,CCTV & TELECOM PWR SUPPL
+       |   |   |---   271-DB-201-S09                           CIRC BRK,PWR SPLY VSD,CL WTR CIRC PMP B
+       |   |   |---   271-DB-201-S10                           CIRC BRK,PWR SPLY VSD,CL WTR CIRC PMP A
+       |   |   |---   271-DB-201-S11                           CIRC BRK,SPARE
+       |   |   |---   271-DB-201-S12                           CIRC BRK,SPARE
+       |   |   |---   271-DB-201-S13                           CIRC BRK,TES TANK FLOW MTR PWR SUPPL
+       |   |   |---   271-DB-201-S14                           CIRC BRK,APDB CONTRL PWR SUPPL
+       |   |   |---   271-DB-201-S15                           CIRC BRK,TRANSF CONTR PNL PWR SUPPL
+       |   |
+       |   |--    271-DB-202                               DISTR BRD,DC SUB-UPS,110V,TIC PKG
+       |   |   |
+       |   |   |---   271-DB-202-R01                           CIRC BRK,CIRC BRK INCOMER 1
+       |   |   |---   271-DB-202-R02                           CIRC BRK,CIRC BRK INCOMER 2
+       |   |   |---   271-DB-202-R03                           CIRC BRK,MV SWG CONTRL CIRC 1
+       |   |   |---   271-DB-202-R04                           CIRC BRK,MV SWG CONTRL CIRC 2
+       |   |   |---   271-DB-202-R05                           CIRC BRK,MCC  CONTRL CIRC 1
+       |   |   |---   271-DB-202-R06                           CIRC BRK,MCC  CONTRL CIRC 2
+       |   |   |---   271-DB-202-R07                           CIRC BRK,SPARE
+       |   |   |---   271-DB-202-R08                           CIRC BRK,SPARE
+       |   |
+       |   |--    271-DB-205                               APDB PANEL,400V,AUX POWER,TIC PKG
+       |   |   |
+       |   |   |---   271-DB-205-Q01                           CIRC BRK,INCOM CUBICLE
+       |   |   |---   271-DB-205-Q02                           CIRC BRK,VSD PNL AUX PWR SUPPL 1
+       |   |   |---   271-DB-205-Q03                           CIRC BRK,MV SWG AUX PWR SUPPL 1
+       |   |   |---   271-DB-205-Q04                           CIRC BRK,HTR A HP OIL SEP UNIT 1
+       |   |   |---   271-DB-205-Q05                           CIRC BRK,HTR B HP OIL SEP UNIT 1
+       |   |   |---   271-DB-205-Q06                           CIRC BRK,HTR A HP OIL SEP UNIT 2
+       |   |   |---   271-DB-205-Q07                           CIRC BRK,HTR B HP OIL SEP UNIT 2
+       |   |   |---   271-DB-205-Q08                           CIRC BRK,HTR A HP OIL SEP UNIT 3
+       |   |   |---   271-DB-205-Q09                           CIRC BRK,HTR B HP OIL SEP UNIT 3
+       |   |   |---   271-DB-205-Q10                           CIRC BRK,PWR SPLY,DB NORM LTG, TIC CONT
+       |   |   |---   271-DB-205-Q11                           CIRC BRK,PWR SPLY,DB NORM LTG, TIC PKG
+       |   |   |---   271-DB-205-Q12                           CIRC BRK,PWR SPLY,DB RECEPT, TIC CONT
+       |   |   |---   271-DB-205-Q13                           CIRC BRK,PWR SPLY,DISTR BRD,RECEPT, TIC
+       |   |   |---   271-DB-205-Q14                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q15                           CIRC BRK,PLC PNL AUX PWR SUPPL
+       |   |   |---   271-DB-205-Q16                           CIRC BRK,PWR SUPPL MOV 11
+       |   |   |---   271-DB-205-Q17                           CIRC BRK,PWR SUPPL MOV 12
+       |   |   |---   271-DB-205-Q18                           CIRC BRK,PWR SUPPL MOV 13
+       |   |   |---   271-DB-205-Q19                           CIRC BRK,PWR SUPPL MOV 14
+       |   |   |---   271-DB-205-Q20                           CIRC BRK,PWR SUPPL MOV 15
+       |   |   |---   271-DB-205-Q21                           CIRC BRK,PWR SUPPL MOV 16
+       |   |   |---   271-DB-205-Q22                           CIRC BRK,PWR SUPPL MOV 17
+       |   |   |---   271-DB-205-Q23                           CIRC BRK,PWR SUPPL MOV 18
+       |   |   |---   271-DB-205-Q24                           CIRC BRK,PWR SUPPL MOV 19
+       |   |   |---   271-DB-205-Q25                           CIRC BRK,PWR SUPPL MOV 20
+       |   |   |---   271-DB-205-Q26                           CIRC BRK,PWR SUPPL MOV 21
+       |   |   |---   271-DB-205-Q27                           CIRC BRK,PWR SUPPL MOV 22
+       |   |   |---   271-DB-205-Q28                           CIRC BRK,PWR SUPPL MOV 23
+       |   |   |---   271-DB-205-Q29                           CIRC BRK,PWR SUPPL MOV 24
+       |   |   |---   271-DB-205-Q30                           CIRC BRK,PWR SUPPL MOV 25
+       |   |   |---   271-DB-205-Q31                           CIRC BRK,PWR SUPPL MOV 26
+       |   |   |---   271-DB-205-Q32                           CIRC BRK,PWR SUPPL MOV 27
+       |   |   |---   271-DB-205-Q33                           CIRC BRK,PWR SUPPL MOV 28
+       |   |   |---   271-DB-205-Q34                           CIRC BRK,CATH PROT 271-EK-002
+       |   |   |---   271-DB-205-Q35                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q36                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q37                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q38                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q39                           CIRC BRK,COMRS MOT 1 LUBE OIL PMP
+       |   |   |---   271-DB-205-Q40                           CIRC BRK,COMRS MOT 2 LUBE OIL PMP
+       |   |   |---   271-DB-205-Q41                           CIRC BRK,COMRS MOT 3 LUBE OIL PMP
+       |   |   |---   271-DB-205-Q42                           CIRC BRK,SPARE
+       |   |   |---   271-DB-205-Q43                           CIRC BRK,PUMP DOWN MOT HTR
+       |   |   |---   271-DB-205-Q44                           CIRC BRK,MV SWG AUX PWR SUPPL 2
+       |   |
+       |   |---   271-EEB-601                              BAR EARTH ELEC,TIC PKG
+       |   |---   271-EEB-602                              BAR EARTH ELEC,TIC PKG
+       |   |---   271-EEB-603                              BAR EARTH ELEC,TIC PKG
+       |   |---   271-EEB-604                              BAR EARTH ELEC,TIC PKG
+       |   |---   271-EEB-605                              BAR EARTH ELEC,TIC PKG
+       |   |---   271-EEB-606                              BAR EARTH ELEC,TIC PKG
+       |   |--    271-EL-201                               MCC ELEC,400V,50HZ,REFGN PKG FOR TIC
+       |   |   |
+       |   |   |--    271-EJB-131-P                            JB FOR WSO
+       |   |   |   |
+       |   |   |   |---   271-WSO-131                              WELDING SOCKET
+       |   |   |
+       |   |   |---   271-EL-201-1/1A                          CIRC BRK,EMERG LIGHT,CONTAINER
+       |   |   |---   271-EL-201-1/1B                          CIRC BRK,SPARE CUBICLE
+       |   |   |---   271-EL-201-1/2A                          CIRC BRK,PUMP DOWN COMPRS MOTOR
+       |   |   |---   271-EL-201-1/2B                          CIRC BRK, HVAC ACU05
+       |   |   |---   271-EL-201-1/3A                          CIRC BRK,HVAC ACU01
+       |   |   |---   271-EL-201-1/3B                          CIRC BRK,HVAC ACU04
+       |   |   |---   271-EL-201-1/4                           CIRC BRK,CIRC BRK,HARMONIK FILTER 1
+       |   |   |---   271-EL-201-1/5                           CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-1/6                           CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-1/7                           CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-10/1                          CIRC BRK,MOT SPC HTRS,AUX TRNF BUS BAR B
+       |   |   |---   271-EL-201-10/2                          CIRC BRK,SPARE CUBICLE
+       |   |   |---   271-EL-201-10/3                          CIRC BRK,APDB PANEL B
+       |   |   |---   271-EL-201-10/4                          CIRC BRK,VSD,HOT WTR PMP A MOT
+       |   |   |---   271-EL-201-10/5                          CIRC BRK,VSD,COOLING WTR CIRC PMP B
+       |   |   |---   271-EL-201-11/1                          CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-11/2A                         CIRC BRK,SPARE CUBICLE
+       |   |   |---   271-EL-201-11/2B                         CIRC BRK, HVAC ACU06
+       |   |   |---   271-EL-201-11/3A                         CIRC BRK,HVAC ACU02
+       |   |   |---   271-EL-201-11/3B                         CIRC BRK,HVAC ACU03
+       |   |   |---   271-EL-201-11/4                          CIRC BRK,CIRC BRK,HARMONIC FILTER 2
+       |   |   |---   271-EL-201-11/5                          CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-11/6                          CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-11/7                          CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-2/1                           CIRC BRK,MOT SPC HTRS,AUX TRNF BUS BAR A
+       |   |   |---   271-EL-201-2/2                           CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-2/3                           CIRC BRK,APDB PANEL A
+       |   |   |---   271-EL-201-2/4                           CIRC BRK,VSD,HOT WTR PMP B MOT
+       |   |   |---   271-EL-201-2/5                           CIRC BRK,VSD,COOLING WTR CIRC PMP A
+       |   |   |---   271-EL-201-3/1                           CIRC BRK,I/O MODULE
+       |   |   |---   271-EL-201-3/2A                          CIRC BRK,VSD,OIL PUMP 1 MOT
+       |   |   |---   271-EL-201-3/2B                          CIRC BRK,SPACE
+       |   |   |---   271-EL-201-3/3                           CIRC BRK,WELD SOK,WS001A
+       |   |   |---   271-EL-201-3/4                           CIRC BRK,VSD,AERO FAN MOTOR 3A&3B
+       |   |   |---   271-EL-201-3/5                           CIRC BRK,VSD,AERO FAN MOTOR 4A&4B
+       |   |   |---   271-EL-201-3/6                           CIRC BRK,EMERG INCOMER
+       |   |   |---   271-EL-201-4/1                           CIRC BRK,AUX CIRC
+       |   |   |---   271-EL-201-5/1                           CIRC BRK,INCOMER A
+       |   |   |---   271-EL-201-6/1                           CIRC BRK,BUS COUPLER
+       |   |   |---   271-EL-201-6/3                           CIRC BRK,VT BUS BAR A&B
+       |   |   |---   271-EL-201-7/1                           CIRC BRK,INCOMER B
+       |   |   |---   271-EL-201-8/1                           CIRC BRK,AUX CIRC
+       |   |   |---   271-EL-201-9/1                           CIRC BRK,I/O MODULE
+       |   |   |---   271-EL-201-9/2A                          CIRC BRK,EMPTY
+       |   |   |---   271-EL-201-9/2B                          CIRC BRK,DISTR BRD, EMG LTG
+       |   |   |---   271-EL-201-9/3A                          CIRC BRK,VSD,OIL PUMP 2 MOT
+       |   |   |---   271-EL-201-9/3B                          CIRC BRK,VSD,OIL PUMP 3 MOT
+       |   |   |---   271-EL-201-9/4                           CIRC BRK,SPARE CUBICLE
+       |   |   |---   271-EL-201-9/5                           CIRC BRK,VSD,AERO FAN MOTOR 1A&1B
+       |   |   |---   271-EL-201-9/6                           CIRC BRK,VSD,AERO FAN MOTOR 2A&2B
+       |   |   |---   271-EL-201-9/7                           CIRC BRK,EMPTY
+       |   |
+       |   |---   271-EL-401                               CTRLR VAR SPD,REFGN PKG
+       |   |--    271-EM-200                               SWGEAR ELEC MV,11KV,TIC PKG CONTAINER
+       |   |   |
+       |   |   |---   271-EM-200-A01                           CIRC BRK,VCB,11KV,630A,STEP DOWN TRANF A
+       |   |   |---   271-EM-200-A02                           CIRC BRK,VCB,11KV,630A, COMP 1 MOTOR
+       |   |   |---   271-EM-200-A03                           CIRC BRK,VCB,11KV,630A, INCOM A
+       |   |   |---   271-EM-200-A04                           CIRC BRK,METERING CUBICLE
+       |   |   |---   271-EM-200-A05                           CIRC BRK,VCB,11KV,630A,BUS TIE
+       |   |   |---   271-EM-200-A06                           CIRC BRK,BUS RISER & METERING
+       |   |   |---   271-EM-200-A07                           CIRC BRK,VCB,11KV,630A,INCOM B
+       |   |   |---   271-EM-200-A08                           CIRC BRK,VCB,11KV,630A,COMP 2 MOTOR
+       |   |   |---   271-EM-200-A09                           CIRC BRK,VCB,11KV,630A,COMP 3 MOTOR
+       |   |   |---   271-EM-200-A10                           CIRC BRK,VCB,11KV,630A,STEP DOWN TRANF B
+       |   |   |---   271-JB-MOI-021                           JB ELEC,MV SWGR
+       |   |   |---   271-JB-MOI-022                           JB ELEC,MV SWGR
+       |   |
+       |   |---   271-EX-200A                              HARMONIC FILTER 1
+       |   |---   271-EX-200B                              HARMONIC FILTER 1
+       |   |--    271-F-FCP-901                            CTRL PNL,FIRE ALARM,TIC CONTAINER,FA-52
+       |   |   |
+       |   |   |---   271-DA-520501                            DET AUD HORN,MCC,TIC-FA-52
+       |   |   |---   271-DA-520502                            DET AUD HORN,MV SWGR,TIC-FA-52
+       |   |   |---   271-DH-520301A                           LINEAR HEAT DT (CABLE AREA)-LINE 1-FA-52
+       |   |   |---   271-DH-520301B                           LINEAR HEAT DT (CABLE AREA)-LINE 2-FA-52
+       |   |   |---   271-DM-520401                            MANUAL CALL POINT, OUTDOOR, FA-52
+       |   |   |---   271-DM-520401A                           MANUAL CALL POINT INDOOR,SWGR-FA-52
+       |   |   |---   271-DM-520402                            MANUAL CALL POINT, OUTDOOR, FA-52
+       |   |   |---   271-DM-520402A                           MANUAL CALL POINT INDOOR,SWGR-FA-52
+       |   |   |---   271-DS-520801                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520802                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520803                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520804                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520805                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520806                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520807                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520808                            DET SMOKE/COMB,MV SWGR,TIC-FA-52
+       |   |   |---   271-DS-520809                            DET SMOKE/COMB,SOUTH,MCC,TIC-FA-52
+       |   |   |---   271-DS-520810                            DET SMOKE/COMB,SOUTH,MCC,TIC-FA-52
+       |   |   |---   271-DS-520811                            DET SMOKE/COMB,SOUTH,MCC,TIC-FA-52
+       |   |   |---   271-DS-520812                            DET SMOKE/COMB,SOUTH,MCC,TIC-FA-52
+       |   |
+       |   |---   271-TR-201A                              TRNF ELEC,11/0.42KV,SWBRD 11.5KV
+       |   |---   271-TR-201B                              TRNF ELEC,11/0.42KV,SWBRD 11.5KV
+       |   |---   271-UCP-901                              CONTROL PANEL,MCP,TIC PKG
+       |   |---   U-27102-ACU01                            HVAC GEN,HVAC 1,TIC PKG CONTAINER
+       |   |---   U-27102-ACU02                            HVAC GEN,HVAC 2,TIC PKG CONTAINER
+       |   |---   U-27102-ACU03                            HVAC GEN,HVAC 3,TIC PKG CONTAINER
+       |   |---   U-27102-ACU04                            HVAC GEN,HVAC 4,TIC PKG CONTAINER
+       |   |---   U-27102-ACU05                            HVAC GEN,HVAC 5,TIC PKG CONTAINER
+       |   |---   U-27102-ACU06                            HVAC GEN,HVAC 6,TIC PKG CONTAINER
+       |   |---   U-27102-FM01A/B-VSD                      CTRLR VAR SPD,AERO FAN MOTOR 1A&1B,TIC
+       |   |---   U-27102-FM02A/B-VSD                      CTRLR VAR SPD,AERO FAN MOTOR 2A&2B,TIC
+       |   |---   U-27102-FM03A/B-VSD                      CTRLR VAR SPD,AERO FAN MOTOR 3A&3B,TIC
+       |   |---   U-27102-FM04A/B-VSD                      CTRLR VAR SPD,AERO FAN MOTOR 4A&4B,TIC
+       |   |---   U-27102-PM01A-VSD                        CTRLR VAR SPD,HOT WTR PMP A,TIC
+       |   |---   U-27102-PM01B-VSD                        CTRLR VAR SPD,HOT WTR PMP B,TIC
+       |   |---   U-27102-PM02A-VSD                        CTRLR VAR SPD,COOLING WTR CIRC PMP A,TIC
+       |   |---   U-27102-PM02B-VSD                        CTRLR VAR SPD,COOLING WTR CIRC PMP B,TIC
+       |   |---   U-27102-PM03-VSD                         CTRLR VAR SPD,OIL PUMP 1,TIC
+       |   |---   U-27102-PM04-VSD                         CTRLR VAR SPD,OIL PUMP 2,TIC
+       |   |---   U-27102-PM05-VSD                         CTRLR VAR SPD,OIL PUMP 3,TIC
+       |
+       |--    U-27102-HC01                             CONDENSER AIR CLD,TIC
+       |   |
+       |   |---   271-VO-1108                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1109                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1136                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1137                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1144                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1145                              VLV GLOBE  3/4" 300#, R134a
+       |   |--    U-27102-F01A                             FAN AXIAL,AIR CLD CNDSR
+       |   |   |
+       |   |   |---   271-VS-058104                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |   |   |---   271-ZT-058132A                           TMTR POSN,AIR CLD CNDSR FAN
+       |   |   |--    U-27102-FM01A                            MOT AC,AIR CLD CNDSR FAN F01A,TIC
+       |   |       |
+       |   |       |---   U-27102-FM01A-LCS                        LCS, MOT AC,AIR CLD CNDSR FAN F01A,TIC
+       |   |
+       |   |--    U-27102-F01B                             FAN AXIAL,AIR CLD CNDSR
+       |       |
+       |       |---   271-VS-058105                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |       |---   U-27102-FM01B                            MOT AC,AIR CLD CNDSR FAN F01B,TIC
+       |
+       |--    U-27102-HC02                             CONDENSER AIR CLD,TIC
+       |   |
+       |   |---   271-VO-1110                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1111                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1138                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1139                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1146                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1147                              VLV GLOBE  3/4" 300#, R134a
+       |   |--    U-27102-F02A                             FAN AXIAL,AIR CLD CNDSR
+       |   |   |
+       |   |   |---   271-VS-058106                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |   |   |---   271-ZT-058132B                           TMTR POSN,AIR CLD CNDSR FAN
+       |   |   |--    U-27102-FM02A                            MOT AC,AIR CLD CNDSR FAN F02A,TIC
+       |   |       |
+       |   |       |---   U-27102-FM02A-LCS                        LCS, MOT AC,AIR CLD CNDSR FAN F02A,TIC
+       |   |
+       |   |--    U-27102-F02B                             FAN AXIAL,AIR CLD CNDSR
+       |       |
+       |       |---   271-VS-058107                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |       |---   U-27102-FM02B                            MOT AC,AIR CLD CNDSR FAN F02B,TIC
+       |
+       |--    U-27102-HC03                             CONDENSER AIR CLD,TIC
+       |   |
+       |   |---   271-VO-1112                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1113                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1140                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1141                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1148                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1149                              VLV GLOBE  3/4" 300#, R134a
+       |   |--    U-27102-F03A                             FAN AXIAL,AIR CLD CNDSR
+       |   |   |
+       |   |   |---   271-VS-058108                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |   |   |---   271-ZT-058132C                           TMTR POSN,AIR CLD CNDSR FAN
+       |   |   |---   U-27102-FM03A                            MOT AC,AIR CLD CNDSR FAN F03A,TIC
+       |   |
+       |   |--    U-27102-F03B                             FAN AXIAL,AIR CLD CNDSR
+       |       |
+       |       |---   271-VS-058109                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |       |---   U-27102-FM03B                            MOT AC,AIR CLD CNDSR FAN F03B,TIC
+       |
+       |--    U-27102-HC04                             CONDENSER AIR CLD,TIC
+       |   |
+       |   |---   271-VO-1114                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1115                              VLV GLB 4",AIR CLD CNDSR
+       |   |---   271-VO-1142                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1143                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1150                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1151                              VLV GLOBE  3/4" 300#, R134a
+       |   |--    U-27102-F04A                             FAN AXIAL,AIR CLD CNDSR
+       |   |   |
+       |   |   |---   271-VS-058110                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |   |   |---   271-ZT-058132D                           TMTR POSN,AIR CLD CNDSR FAN
+       |   |   |---   U-27102-FM04A                            MOT AC,AIR CLD CNDSR FAN F04A,TIC
+       |   |
+       |   |--    U-27102-F04B                             FAN AXIAL,AIR CLD CNDSR
+       |       |
+       |       |---   271-VS-058111                            SWTCH VIBN,AIR CLD CNDSR FAN
+       |       |---   U-27102-FM04B                            MOT AC,AIR CLD CNDSR FAN F04B,TIC
+       |
+       |--    U-27102-HE07A                            COOLING COIL,AIR INTAKE,GTG A
+       |   |
+       |   |---   271-LS-058115                            SWTCH LVL,CLG COIL
+       |   |--    271-TCV-058137A                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058137A                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TCV-058137B                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058137B                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TT-058134                            TMTR TEMP,INLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058134                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058134                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058135                            TMTR TEMP,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058135                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058135                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058136                            TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058136                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058136                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058137A                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058137A                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058137A                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058137B                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058137B                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058137B                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058137C                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058137C                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058137C                           THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UT-058101                            TMTR MOIST,CLG COIL
+       |   |---   271-UT-058102                            TMTR MOIST,CLG COIL
+       |   |---   271-VBB-1024                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1025                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1026                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1031                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1032                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1038                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1039                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1080                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VU-1020                              VLV BFLY,ISOL,INLT,CLG COIL
+       |   |---   271-VU-1021                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1022                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1023                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1024                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |
+       |---   U-27102-HE07B                            COOLING COIL,AIR INTAKE,GTG A
+       |--    U-27102-HE08A                            COOLING COIL,AIR INTAKE,GTG B
+       |   |
+       |   |---   271-LS-058116                            SWTCH LVL,CLG COIL
+       |   |--    271-TCV-058141A                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058141A                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TCV-058141B                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058141B                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TT-058138                            TMTR TEMP,INLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058138                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058138                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058139                            TMTR TEMP,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058139                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058139                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058140                            TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058140                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058140                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058141A                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058141A                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058141A                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058141B                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058141B                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058141B                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058141C                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058141C                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058141C                           THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UT-058103                            TMTR MOIST,CLG COIL
+       |   |---   271-UT-058104                            TMTR MOIST,CLG COIL
+       |   |---   271-VBB-1035                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1036                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1037                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1040                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1041                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1042                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1043                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1082                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VU-1025                              VLV BFLY,ISOL,INLT,CLG COIL
+       |   |---   271-VU-1026                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1027                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1028                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1029                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |
+       |---   U-27102-HE08B                            COOLING COIL,AIR INTAKE,GTG B
+       |--    U-27102-HE09A                            COOLING COIL,AIR INTAKE,GTG C
+       |   |
+       |   |---   271-LS-058117                            SWTCH LVL,CLG COIL
+       |   |--    271-TCV-058145A                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058145A                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TCV-058145B                          VLV MOTD,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058145B                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TT-058142                            TMTR TEMP,INLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058142                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058142                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058143                            TMTR TEMP,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058143                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058143                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058144                            TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058144                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058144                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058145A                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058145A                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058145A                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058145B                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058145B                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058145B                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058145C                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058145C                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058145C                           THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UT-058105                            TMTR MOIST,CLG COIL
+       |   |---   271-UT-058106                            TMTR MOIST,CLG COIL
+       |   |---   271-VBB-1046                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1047                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1048                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1051                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1052                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1053                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1054                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1084                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VU-1030                              VLV BFLY,ISOL,INLT,CLG COIL
+       |   |---   271-VU-1031                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1032                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1033                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1034                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |
+       |---   U-27102-HE09B                            COOLING COIL,AIR INTAKE,GTG C
+       |--    U-27102-HE10A                            COOLING COIL,AIR INTAKE,GTG D
+       |   |
+       |   |---   271-LS-058118                            SWTCH LVL,CLG COIL
+       |   |--    271-TCV-058149A                          VLV MOTD,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058149A                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TCV-058149B                          VLV MOTD,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058149B                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TT-058146                            TMTR TEMP,INLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058146                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058146                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058147                            TMTR TEMP,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058147                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058147                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058148                            TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058148                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058148                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058149A                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058149A                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058149A                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058149B                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058149B                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058149B                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058149C                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058149C                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058149C                           THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UT-058107                            TMTR MOIST,CLG COIL
+       |   |---   271-UT-058108                            TMTR MOIST,CLG COIL
+       |   |---   271-VBB-1057                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1058                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1059                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1062                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1063                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1064                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1065                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1086                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VU-1035                              VLV BFLY,ISOL,INLT,CLG COIL
+       |   |---   271-VU-1036                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1037                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1038                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1039                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |
+       |---   U-27102-HE10B                            COOLING COIL,AIR INTAKE,GTG D
+       |--    U-27102-HE11A                            COOLING COIL,AIR INTAKE,GTG E
+       |   |
+       |   |---   271-LS-058119                            SWTCH LVL,CLG COIL
+       |   |--    271-TCV-058153A                          VLV MOTD,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058153A                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TCV-058153B                          VLV MOTD,CLG COIL
+       |   |   |
+       |   |   |---   271-ZT-058153B                           TMTR POSN,TEMP CTRL VLV
+       |   |
+       |   |--    271-TT-058150                            TMTR TEMP,INLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058150                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058150                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058151                            TMTR TEMP,OUTLT,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058151                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058151                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058152                            TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058152                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058152                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058153A                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058153A                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058153A                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058153B                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058153B                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058153B                           THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058153C                           TMTR TEMP,CLG COIL
+       |   |   |
+       |   |   |---   271-TE-058153C                           ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058153C                           THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UT-058109                            TMTR MOIST,CLG COIL
+       |   |---   271-UT-058110                            TMTR MOIST,CLG COIL
+       |   |---   271-VBB-1068                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1069                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1070                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1073                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1074                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1075                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1076                             VLV BALL  2" 150#, WATER
+       |   |---   271-VBB-1088                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VU-1040                              VLV BFLY,ISOL,INLT,CLG COIL
+       |   |---   271-VU-1041                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1042                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1043                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |   |---   271-VU-1044                              VLV BFLY,ISOL,OUTLT,CLG COIL
+       |
+       |---   U-27102-HE11B                            COOLING COIL,AIR INTAKE,GTG E
+       |--    U-27102-K01                              HP COMPR R-134A,TIC
+       |   |
+       |   |---   271-PCV-058136                           VLV MOTD,HP COMPR
+       |   |---   271-PDS-058101                           SWTCH PRS,HP COMPR
+       |   |---   271-PS-058101                            SWTCH PRS,HP COMPR
+       |   |---   271-PS-058102                            SWTCH PRS,HP COMPR
+       |   |---   271-PT-058111                            TMTR PRS,HP COMPR
+       |   |---   271-PT-058112                            TMTR PRS,HP COMPR
+       |   |---   271-PT-058116                            TMTR PRS,HP COMPR
+       |   |---   271-PT-058136                            TMTR PRS,HP COMPR
+       |   |--    271-TT-058156                            TMTR TEMP,HP COMPR
+       |   |   |
+       |   |   |---   271-TE-058156                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058156                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058157                            TMTR TEMP,HP COMPR
+       |   |   |
+       |   |   |---   271-TE-058157                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058157                            THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UX-058101A                           VLV SOLND,HP COMPR
+       |   |---   271-UX-058101B                           VLV SOLND,HP COMPR
+       |   |---   271-VO-1174                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |---   271-VS-058101                            SWTCH VIBN,HP COMPR
+       |   |---   271-ZT-058101                            TMTR POSN,HP COMPR
+       |   |--    U-27102-HE01                             EVAPORATOR,HP COMPR,TIC
+       |   |   |
+       |   |   |---   271-FS-058101                            SWTCH FLOW,EVAPR HP COMPR UNIT
+       |   |   |--    271-LCV-058101A                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058101A                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |--    271-LCV-058101B                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058101B                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |---   271-LG-058103                            IND LVL,OIL CLR
+       |   |   |---   271-LS-058112                            SWTCH LVL,OIL CLR
+       |   |   |---   271-LT-058103                            TMTR LVL,OIL CLR
+       |   |   |---   271-PG-058109                            IND PRS,OIL CLR
+       |   |   |---   271-PG-058110                            IND PRS,OIL CLR
+       |   |   |---   271-PSV-058112                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PSV-058113                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PT-058105                            TMTR PRS,EVAPR HP COMPR UNIT
+       |   |   |--    271-PT-058133                            TMTR PRS,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-VBB-058133                           VLV BALL  2"-1/2" 300#, R-134a
+       |   |   |
+       |   |   |---   271-S-011                                FLTR YTYPE,OIL CLR
+       |   |   |---   271-S-012                                FLTR YTYPE,OIL CLR
+       |   |   |--    271-TT-058129                            TMTR TEMP,EVAPR HP COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-TE-058129                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058129                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VBB-058105                           VLV BALL  2"-1/2" 300#, WATER
+       |   |   |---   271-VBB-1008                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1009                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1015                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1094                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1116                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VO-1021                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1022                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1023                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1024                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1154                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1159                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1269                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1272                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1273                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1278                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1279                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1306                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1307                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VU-1007                              VLV BFLY,ISOL,INLT,EVAPR HP COMPR UNIT
+       |   |   |---   271-VU-1009                              VLV BFLY,ISOL,OUTLT,EVAPR HP COMPR UNIT
+       |   |   |---   271-XV-058101                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058102                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058107                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058110                            VLV SOLND,OIL CLR
+       |   |
+       |   |--    U-27102-HE04                             OIL COOLER,HP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058103                           VLV PSV GEN,HP OIL CLR
+       |   |   |--    271-TCV-058159                           VLV MOTD,OIL CLR HP COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-VBB-058159                           VLV BALL  2" 150#, WATER
+       |   |   |   |---   271-ZT-058159                            TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |---   271-VBB-1016                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1102                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1106                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1107                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1120                             VLV BALL  3/8" 150#, WATER
+       |   |   |---   271-VBB-1121                             VLV BALL  3/8" 150#, WATER
+       |   |
+       |   |--    U-27102-HE12                             ECONOMIZER,HP COMPRESSOR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058110                           VLV PSV GEN,ECONOMIZER HP
+       |   |   |---   271-PT-058117                            TMTR PRS,HT EXCH
+       |   |   |--    271-TCV-058162A                          VLV MOTD,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-ZT-058162A                           TMTR POSN,TEMP CTRL VLV
+       |   |   |   |---   271-ZT-058171A                           TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |--    271-TCV-058162B                          VLV MOTD,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-ZT-058162B                           TMTR POSN,TEMP CTRL VLV
+       |   |   |   |---   271-ZT-058171B                           TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |--    271-TT-058160                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058160                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058160                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058161                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058161                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058161                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058162                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058162                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058162                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1003                              VLV GATE 3",HT EXCH
+       |   |   |---   271-VO-1018                              VLV GLB 6",ISOL,HT EXCH
+       |   |   |---   271-VO-1188                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1189                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1191                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1227                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1230                              VLV GLOBE  3/4" 300#, R134a
+       |   |
+       |   |--    U-27102-KM01                             MOT AC,HP COMPR R-134A,TIC
+       |   |   |
+       |   |   |--    271-TT-058154                            TMTR TEMP,HP COMPR MOT
+       |   |   |   |
+       |   |   |   |---   271-TE-058154                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058154                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058155                            TMTR TEMP,HP COMPR MOT
+       |   |   |   |
+       |   |   |   |---   271-TE-058155                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058155                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   U-27102-KM01-LCS                         LCS, MOT AC,HP COMPR R-134A,TIC
+       |   |   |--    U-27102-PM06                             LUBE OIL PMP MOT,COMPR MOT 1,TIC
+       |   |       |
+       |   |       |---   U-27102-PM06-LCS                         LCS, LUBE OIL PMP MOT,COMPR MOT 1,TIC
+       |   |
+       |   |--    U-27102-P03                              OIL PUMP,HP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PT-058114                            TMTR PRS,HP OIL PMP
+       |   |   |---   271-PT-058115                            TMTR PRS,HP OIL PMP
+       |   |   |--    271-TT-058159                            TMTR TEMP,HP OIL PMP
+       |   |   |   |
+       |   |   |   |---   271-TE-058159                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058159                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1302                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |---   271-VO-1311                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |--    U-27102-PM03                             MOT AC,HP OIL PMP,TIC
+       |   |       |
+       |   |       |---   271-ZT-058107                            TMTR POSN,HP OIL PMP MOT
+       |   |       |---   U-27102-PM03-LCS                         LCS, MOT AC,HP OIL PMP,TIC
+       |   |
+       |   |--    U-27102-S01A                             OIL SUPERFILTER,HP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058101                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1091                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1125                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1183                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1184                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-S01B                             OIL SUPERFILTER,HP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058102                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1092                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1126                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1185                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1186                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-V06                              OIL SEPARATOR,HP COMPR,TIC
+       |       |
+       |       |---   271-LS-058106                            SWTCH LVL,HP OIL SEP
+       |       |---   271-LS-058107                            SWTCH LVL,HP OIL SEP
+       |       |---   271-PG-058101                            IND PRS,HP OIL SEP
+       |       |---   271-PG-058102                            IND PRS,HP OIL SEP
+       |       |---   271-PSV-058101                           VLV PSV GEN,HP OIL SEP
+       |       |---   271-PSV-058102                           VLV PSV GEN,HP OIL SEP
+       |       |--    271-PT-058113                            TMTR PRS,HP OIL SEP
+       |       |   |
+       |       |   |---   271-VBB-058113                           VLV BALL  2"-1/2" 300#, R-134a
+       |       |
+       |       |--    271-TT-058158                            TMTR TEMP,HP OIL SEP
+       |       |   |
+       |       |   |---   271-TE-058158                            ELEM TEMP,TEMP TMTR
+       |       |   |---   271-TW-058158                            THRMWL,TEMP TMTR
+       |       |
+       |       |---   271-VO-1176                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1259                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1284                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1285                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VS-1001                              VLV GATE 6",HP OIL SEP
+       |       |---   U-27102-HE15A                            HTR ELEC, HP OIL SEP UNIT
+       |       |---   U-27102-HE15B                            HTR ELEC, HP OIL SEP UNIT
+       |
+       |--    U-27102-K02                              LP COMPR R-134A,TIC
+       |   |
+       |   |---   271-PCV-058137                           VLV MOTD,LP COMPR
+       |   |---   271-PDS-058102                           SWTCH PRS,LP COMPR
+       |   |---   271-PS-058103                            SWTCH PRS,LP COMPR
+       |   |---   271-PS-058104                            SWTCH PRS,LP COMPR
+       |   |---   271-PT-058118                            TMTR PRS,LP COMPR
+       |   |---   271-PT-058119                            TMTR PRS,LP COMPR
+       |   |---   271-PT-058123                            TMTR PRS,LP COMPR
+       |   |---   271-PT-058137                            TMTR PRS,LP COMPR
+       |   |--    271-TT-058163                            TMTR TEMP,LP COMPR
+       |   |   |
+       |   |   |---   271-TE-058163                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058163                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058164                            TMTR TEMP,LP COMPR
+       |   |   |
+       |   |   |---   271-TE-058164                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058164                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058165                            TMTR TEMP,LP COMPR
+       |   |   |
+       |   |   |---   271-TE-058165                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058165                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058166                            TMTR TEMP,LP COMPR
+       |   |   |
+       |   |   |---   271-TE-058166                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058166                            THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UX-058102A                           VLV SOLND,LP COMPR
+       |   |---   271-UX-058102B                           VLV SOLND,LP COMPR
+       |   |---   271-VO-1167                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |---   271-VS-058102                            SWTCH VIBN,LP COMPR
+       |   |---   271-ZT-058103                            TMTR POSN,LP COMPR
+       |   |--    U-27102-HE02                             EVAPORATOR,LP COMPR,TIC
+       |   |   |
+       |   |   |---   271-FS-058102                            SWTCH FLOW,EVAPR LP COMPR UNIT
+       |   |   |--    271-LCV-058102A                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058102A                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |--    271-LCV-058102B                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058102B                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |---   271-LG-058104                            IND LVL,OIL CLR
+       |   |   |---   271-LS-058113                            SWTCH LVL,OIL CLR
+       |   |   |---   271-LT-058104                            TMTR LVL,OIL CLR
+       |   |   |---   271-PG-058111                            IND PRS,OIL CLR
+       |   |   |---   271-PG-058112                            IND PRS,OIL CLR
+       |   |   |---   271-PSV-058114                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PSV-058115                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PT-058106                            TMTR PRS,OIL CLR HP COMPR UNIT
+       |   |   |--    271-PT-058134                            TMTR PRS,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-VBB-058134                           VLV BALL  2"-1/2" 300#, R-134a
+       |   |   |
+       |   |   |---   271-S-013                                FLTR YTYPE,OIL CLR
+       |   |   |---   271-S-014                                FLTR YTYPE,OIL CLR
+       |   |   |--    271-TT-058130                            TMTR TEMP,OIL CLR HP COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-TE-058130                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058130                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VBB-058106                           VLV BALL  2"-1/2" 300#, WATER
+       |   |   |---   271-VBB-1010                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1011                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1099                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1115                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1117                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VO-1053                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1054                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1055                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1056                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1161                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1166                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1270                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1274                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1275                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1280                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1281                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1308                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1316                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VU-1010                              VLV BFLY,ISOL,INLT,EVAPR LP COMPR UNIT
+       |   |   |---   271-VU-1012                              VLV BFLY,ISOL,OUTLT,EVAPR LP COMPR UNIT
+       |   |   |---   271-XV-058103                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058104                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058108                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058111                            VLV SOLND,OIL CLR
+       |   |
+       |   |--    U-27102-HE05                             OIL COOLER,LP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058106                           VLV PSV GEN,LP OIL CLR
+       |   |   |--    271-TCV-058168                           VLV MOTD,OIL CLR LP COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-VBB-058168                           VLV BALL  2" 150#, WATER
+       |   |   |   |---   271-ZT-058168                            TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |---   271-VBB-1017                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1027                             VLV BALL  3/8" 150#, WATER
+       |   |   |---   271-VBB-1028                             VLV BALL  3/8" 150#, WATER
+       |   |   |---   271-VBB-1103                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1108                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1109                             VLV BALL  3/4" 150#, WATER
+       |   |
+       |   |--    U-27102-HE13                             ECONOMIZER,LP COMPRESSOR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058111                           VLV PSV GEN,ECONOMIZER LP
+       |   |   |---   271-PT-058124                            TMTR PRS,HT EXCH
+       |   |   |---   271-TCV-058171A                          VLV MOTD,HT EXCH
+       |   |   |---   271-TCV-058171B                          VLV MOTD,HT EXCH
+       |   |   |--    271-TT-058169                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058169                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058169                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058170                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058170                            ELEM TEMP,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058171                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058171                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058171                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1035                              VLV GEN 3",HT EXCH
+       |   |   |---   271-VO-1052                              VLV GLB 6",HT EXCH
+       |   |   |---   271-VO-1205                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1206                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1208                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1233                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1236                              VLV GLOBE  3/4" 300#, R134a
+       |   |
+       |   |--    U-27102-KM02                             MOT AC,LP COMPR R-134A,TIC
+       |   |   |
+       |   |   |---   U-27102-KM02-LCS                         LCS, MOT AC,LP COMPR R-134A,TIC
+       |   |   |--    U-27102-PM07                             LUBE OIL PMP MOT,COMPR MOT 2,TIC
+       |   |       |
+       |   |       |---   U-27102-PM07-LCS                         LCS, LUBE OIL PMP MOT,COMPR MOT 2,TIC
+       |   |
+       |   |--    U-27102-P04                              OIL PUMP,LP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PT-058121                            TMTR PRS,LP OIL PMP
+       |   |   |---   271-PT-058122                            TMTR PRS,LP OIL PMP
+       |   |   |--    271-TT-058168                            TMTR TEMP,LP OIL PMP
+       |   |   |   |
+       |   |   |   |---   271-TW-058168                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1303                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |---   271-VO-1312                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |--    U-27102-PM04                             MOT AC,LP OIL PMP,TIC
+       |   |       |
+       |   |       |---   271-ZT-058109                            TMTR POSN,LP OIL PMP MOT
+       |   |       |---   U-27102-PM04-LCS                         LCS, MOT AC,LP OIL PMP,TIC
+       |   |
+       |   |--    U-27102-S02A                             OIL SUPERFILTER,LP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058104                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1127                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1129                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1200                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1201                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-S02B                             OIL SUPERFILTER,LP COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058105                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1128                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1130                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1202                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1203                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-V07                              OIL SEPARATOR,LP COMPR,TIC
+       |       |
+       |       |---   271-LS-058108                            SWTCH LVL,LP OIL SEP
+       |       |---   271-LS-058109                            SWTCH LVL,LP OIL SEP
+       |       |---   271-PG-058103                            IND PRS,LP OIL SEP
+       |       |---   271-PG-058104                            IND PRS,LP OIL SEP
+       |       |---   271-PSV-058104                           VLV PSV GEN,LP OIL SEP
+       |       |---   271-PSV-058105                           VLV PSV GEN,LP OIL SEP
+       |       |--    271-PT-058120                            TMTR PRS,LP OIL SEP
+       |       |   |
+       |       |   |---   271-VBB-058120                           VLV BALL  2"-1/2" 300#, R-134a
+       |       |
+       |       |--    271-TT-058167                            TMTR TEMP,LP OIL SEP
+       |       |   |
+       |       |   |---   271-TE-058167                            ELEM TEMP,TEMP TMTR
+       |       |   |---   271-TW-058167                            THRMWL,TEMP TMTR
+       |       |
+       |       |---   271-VO-1193                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1260                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1286                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1287                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VS-1002                              VLV GEN 6",LP OIL SEP
+       |       |---   U-27102-HE16A                            HTR ELEC, LP OIL SEP UNIT
+       |       |---   U-27102-HE16B                            HTR ELEC, LP OIL SEP UNIT
+       |
+       |--    U-27102-K03                              STANDBY COMPR R-134A,TIC
+       |   |
+       |   |---   271-PCV-058138                           VLV MOTD,SB COMPR
+       |   |---   271-PDS-058103                           SWTCH PRS,SB COMPR
+       |   |---   271-PS-058105                            SWTCH PRS,SB COMPR
+       |   |---   271-PS-058106                            SWTCH PRS,SB COMPR
+       |   |---   271-PT-058125                            TMTR PRS,SB COMPR
+       |   |---   271-PT-058126                            TMTR PRS,SB COMPR
+       |   |---   271-PT-058130                            TMTR PRS,SB COMPR
+       |   |---   271-PT-058138                            TMTR PRS,SB COMPR
+       |   |--    271-TT-058174                            TMTR TEMP,SB COMPR
+       |   |   |
+       |   |   |---   271-TE-058174                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058174                            THRMWL,TEMP TMTR
+       |   |
+       |   |--    271-TT-058175                            TMTR TEMP,SB COMPR
+       |   |   |
+       |   |   |---   271-TE-058175                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058175                            THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-UX-058103A                           VLV SOLND,SB COMPR
+       |   |---   271-UX-058103B                           VLV SOLND,SB COMPR
+       |   |---   271-VO-1160                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |---   271-VS-058103                            SWTCH VIBN,SB COMPR
+       |   |---   271-ZT-058105                            TMTR POSN,SB COMPR
+       |   |--    U-27102-HE03                             EVAPORATOR,STANDBY COMPR,TIC
+       |   |   |
+       |   |   |---   271-FS-058103                            SWTCH FLOW,EVAPR SB COMPR UNIT
+       |   |   |--    271-LCV-058103A                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058103A                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |--    271-LCV-058103B                          VLV MOTD,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-ZT-058103B                           TMTR POSN,LVL CTRL VLV
+       |   |   |
+       |   |   |---   271-LG-058105                            IND LVL,OIL CLR
+       |   |   |---   271-LS-058114                            SWTCH LVL,OIL CLR
+       |   |   |---   271-LT-058105                            TMTR LVL,OIL CLR
+       |   |   |---   271-PG-058113                            IND PRS,OIL CLR
+       |   |   |---   271-PG-058114                            IND PRS,OIL CLR
+       |   |   |---   271-PSV-058116                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PSV-058117                           VLV PSV GEN,OIL CLR
+       |   |   |---   271-PT-058107                            TMTR PRS,EVAPR SB COMPR UNIT
+       |   |   |--    271-PT-058135                            TMTR PRS,OIL CLR
+       |   |   |   |
+       |   |   |   |---   271-VBB-058135                           VLV BALL  2"-1/2" 300#, R-134a
+       |   |   |
+       |   |   |---   271-S-015                                FLTR YTYPE,OIL CLR
+       |   |   |---   271-S-016                                FLTR YTYPE,OIL CLR
+       |   |   |--    271-TT-058131                            TMTR TEMP,EVAPR SB COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-TE-058131                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058131                            THRMWL,TEMP TMTR
+       |   |   |   |---   271-ZT-058131A                           TMTR POSN,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VBB-058107                           VLV BALL  2"-1/2" 300#, WATER
+       |   |   |---   271-VBB-1014                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1021                             VLV BALL  1" 150#, WATER
+       |   |   |---   271-VBB-1098                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1114                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1118                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VO-1085                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1086                              VLV GLB 3",OIL CLR
+       |   |   |---   271-VO-1087                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1088                              VLV GEN 3",OIL CLR
+       |   |   |---   271-VO-1168                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1170                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1173                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1271                              VLV GLOBE  3/4" 300#, R134a+OIL
+       |   |   |---   271-VO-1276                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1277                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1282                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1283                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1309                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VU-1013                              VLV BFLY,ISOL,INLT,EVAPR SB COMPR UNIT
+       |   |   |---   271-VU-1015                              VLV BFLY,ISOL,OUTLT,EVAPR SB COMPR UNIT
+       |   |   |---   271-XV-058105                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058106                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058109                            VLV SOLND,OIL CLR
+       |   |   |---   271-XV-058112                            VLV SOLND,OIL CLR
+       |   |
+       |   |--    U-27102-HE06                             OIL COOLER,STANDBY COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058109                           VLV PSV GEN,SB OIL CLR
+       |   |   |--    271-TCV-058177                           VLV MOTD,OIL CLR SB COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-VBB-058177                           VLV BALL  2" 150#, WATER
+       |   |   |   |---   271-ZT-058177                            TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |--    271-TT-058132                            TMTR TEMP,OIL CLR SB COMPR UNIT
+       |   |   |   |
+       |   |   |   |---   271-TE-058132                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058132                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VBB-1018                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1029                             VLV BALL  3/8" 150#, WATER
+       |   |   |---   271-VBB-1030                             VLV BALL  3/8" 150#, WATER
+       |   |   |---   271-VBB-1110                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1111                             VLV BALL  3/4" 150#, WATER
+       |   |   |---   271-VBB-1119                             VLV BALL  2" 150#, WATER
+       |   |   |---   271-VBB-1131                             VLV BALL  3/4" 150#, WATER
+       |   |
+       |   |--    U-27102-HE14                             ECONOMIZER,SB COMPRESSOR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058112                           VLV PSV GEN,ECONOMIZER SB
+       |   |   |---   271-PT-058131                            TMTR PRS,HT EXCH
+       |   |   |--    271-TCV-058180A                          VLV MOTD,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-ZT-058180A                           TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |--    271-TCV-058180B                          VLV MOTD,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-ZT-058180B                           TMTR POSN,TEMP CTRL VLV
+       |   |   |
+       |   |   |--    271-TT-058178                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058178                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058178                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058179                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058179                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058179                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058180                            TMTR TEMP,HT EXCH
+       |   |   |   |
+       |   |   |   |---   271-TE-058180                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058180                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1067                              VLV GATE 3",HT EXCH
+       |   |   |---   271-VO-1084                              VLV GLB 6",HT EXCH
+       |   |   |---   271-VO-1222                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1223                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1225                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1239                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1242                              VLV GLOBE  3/4" 300#, R134a
+       |   |
+       |   |--    U-27102-KM03                             MOT AC,STANDBY COMPR R-134A,TIC
+       |   |   |
+       |   |   |--    271-TT-058172                            TMTR TEMP,SB COMPR MOT
+       |   |   |   |
+       |   |   |   |---   271-TE-058172                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058172                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |--    271-TT-058173                            TMTR TEMP,SB COMPR MOT
+       |   |   |   |
+       |   |   |   |---   271-TE-058173                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058173                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   U-27102-KM03-LCS                         LCS, MOT AC,STANDBY COMPR R-134A,TIC
+       |   |   |--    U-27102-PM08                             LUBE OIL PMP MOT,COMPR MOT 3,TIC
+       |   |       |
+       |   |       |---   U-27102-PM08-LCS                         LCS, LUBE OIL PMP MOT,COMPR MOT 3,TIC
+       |   |
+       |   |--    U-27102-P05                              OIL PUMP,STANDBY COMPR,TIC
+       |   |   |
+       |   |   |---   271-PT-058128                            TMTR PRS,SB OIL PMP
+       |   |   |---   271-PT-058129                            TMTR PRS,SB OIL PMP
+       |   |   |--    271-TT-058177                            TMTR TEMP,SB OIL PMP
+       |   |   |   |
+       |   |   |   |---   271-TE-058177                            ELEM TEMP,TEMP TMTR
+       |   |   |   |---   271-TW-058177                            THRMWL,TEMP TMTR
+       |   |   |
+       |   |   |---   271-VO-1304                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |---   271-VO-1313                              VLV GLOBE  3/4" 300#, OIL
+       |   |   |--    U-27102-PM05                             MOT AC,STANDBY OIL PMP,TIC
+       |   |       |
+       |   |       |---   271-ZT-058111                            TMTR POSN,SB OIL PMP MOT
+       |   |       |---   U-27102-PM05-LCS                         LCS, MOT AC,STANDBY OIL PMP,TIC
+       |   |
+       |   |--    U-27102-S03A                             OIL SUPERFILTER,STANDBY COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058107                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1132                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1134                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1217                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1218                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-S03B                             OIL SUPERFILTER,STANDBY COMPR,TIC
+       |   |   |
+       |   |   |---   271-PRV-058108                           VLV PSV GEN,OIL FLT
+       |   |   |---   271-VBB-1133                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VBB-1135                             VLV BALL  2" 300#, OIL
+       |   |   |---   271-VO-1219                              VLV GLOBE  3/4" 300#, R134a
+       |   |   |---   271-VO-1220                              VLV GLOBE  3/4" 300#, OIL
+       |   |
+       |   |--    U-27102-V08                              OIL SEPARATOR,STANDBY COMPR,TIC
+       |       |
+       |       |---   271-LS-058110                            SWTCH LVL,SB OIL SEP
+       |       |---   271-LS-058111                            SWTCH LVL,SB OIL SEP
+       |       |---   271-PG-058105                            IND PRS,SB OIL SEP
+       |       |---   271-PG-058106                            IND PRS,SB OIL SEP
+       |       |---   271-PSV-058107                           VLV PSV GEN,SB OIL SEP
+       |       |---   271-PSV-058108                           VLV PSV GEN,SB OIL SEP
+       |       |--    271-PT-058127                            TMTR PRS,SB OIL SEP
+       |       |   |
+       |       |   |---   271-VBB-058127                           VLV BALL  2"-1/2" 300#, R-134a
+       |       |
+       |       |--    271-TT-058176                            TMTR TEMP,SB OIL SEP
+       |       |   |
+       |       |   |---   271-TE-058176                            ELEM TEMP,TEMP TMTR
+       |       |   |---   271-TW-058176                            THRMWL,TEMP TMTR
+       |       |
+       |       |---   271-VO-1210                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1261                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1288                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VO-1289                              VLV GLOBE  3/4" 300#, R134a
+       |       |---   271-VS-1003                              VLV GATE 6",SB OIL SEP
+       |       |---   U-27102-HE17A                            HTR ELEC, SB OIL SEP UNIT
+       |       |---   U-27102-HE17B                            HTR ELEC, SB OIL SEP UNIT
+       |
+       |--    U-27102-K04                              PUMP DOWN COMPR,TIC
+       |   |
+       |   |---   271-PDS-058104                           SWTCH PRS,COMPR
+       |   |---   271-PDS-058105                           SWTCH PRS,COMPR
+       |   |---   271-PG-058115                            IND PRS,COMPR
+       |   |---   271-PG-058116                            IND PRS,COMPR
+       |   |---   271-PG-058117                            IND PRS,COMPR
+       |   |---   271-VO-1310                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1314                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   271-VO-1315                              VLV GLOBE  3/4" 300#, R134a
+       |   |---   U-27102-HE16                             HTR ELEC,PMP DOWN UNIT,REFGN PKG
+       |   |--    U-27102-KM04                             MOT AC,PUMP DOWN COMPR,TIC
+       |   |   |
+       |   |   |---   U-27102-KM04-LCS                         LCS, MOT AC,PUMP DOWN COMPR,TIC
+       |   |
+       |   |---   U-27102-V10                              OIL SEPARATOR,PUMP DOWN UNITR,TIC
+       |
+       |--    U-27102-P01A                             HOT WTR PMP A,TIC
+       |   |
+       |   |--    271-PT-058102A                           TMTR PRS,SUC,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058102A                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058103A                           TMTR PRS,D/C,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058103A                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058104                            TMTR PRS,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058104                           VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |---   271-S-001                                FLTR YTYPE,SUC,HOT WTR PMP
+       |   |--    271-TT-058128                            TMTR TEMP,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-TE-058128                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058128                            THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-VBB-1004                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1012                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1049                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1101                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1104                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VC-1002                              VLV CHK,D/C,HOT WTR PMP
+       |   |---   271-VU-1003                              VLV BFLY,ISOL,SUC,HOT WTR PMP
+       |   |---   271-VU-1005                              VLV BFLY,ISOL,D/C,HOT WTR PMP
+       |   |---   271-VU-1008                              VLV BFLY,ISOL,D/C,HOT WTR PMP
+       |   |---   271-VU-1011                              VLV BFLY,ISOL,D/C,HOT WTR PMP
+       |   |---   271-VU-1014                              VLV BFLY,ISOL,D/C,HOT WTR PMP
+       |   |--    U-27102-PM01A                            MOT AC,HOT WTR PMP A,TIC
+       |       |
+       |       |---   U-27102-PM01A-LCS                        LCS, MOT AC,HOT WTR PMP A,TIC
+       |
+       |--    U-27102-P01B                             HOT WTR PMP B,TIC
+       |   |
+       |   |--    271-FT-058101                            TMTR FLOW,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-ZT-058131B                           TMTR POSN,FLOW TMTR
+       |   |
+       |   |--    271-PT-058101                            TMTR PRS,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058101                           VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058102B                           TMTR PRS,SUC,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058102B                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058103B                           TMTR PRS,D/C,HOT WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058103B                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |---   271-S-002                                FLTR YTYPE,SUC,HOT WTR PMP
+       |   |---   271-VBB-1003                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1007                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1013                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1100                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1105                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VC-1003                              VLV CHK,D/C,HOT WTR PMP
+       |   |---   271-VU-1004                              VLV BFLY,ISOL,SUC,HOT WTR PMP
+       |   |---   271-VU-1006                              VLV BFLY,ISOL,D/C,HOT WTR PMP
+       |   |---   271-VU-1046                              VLV BFLY,ISOL,HOT WTR PMP
+       |   |--    U-27102-PM01B                            MOT AC,HOT WTR PMP B,TIC
+       |       |
+       |       |---   U-27102-PM01B-LCS                        LCS, MOT AC,HOT WTR PMP B,TIC
+       |
+       |--    U-27102-P02A                             COLD WTR CIRC PMP A,TIC
+       |   |
+       |   |--    271-PT-058108A                           TMTR PRS,SUC,COLD WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058108A                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058109A                           TMTR PRS,D/C,COLD WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058109A                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |---   271-S-003                                FLTR YTYPE,SUC,COLD WTR PMP
+       |   |---   271-VBB-1019                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1022                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1050                             VLV BALL  1" 150#, WATER
+       |   |---   271-VBB-1096                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1123                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1136                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VC-1005                              VLV CHK,D/C,COLD WTR PMP
+       |   |---   271-VU-1016                              VLV BFLY,ISOL,SUC,COLD WTR PMP
+       |   |---   271-VU-1018                              VLV BFLY,ISOL,D/C,COLD WTR PMP
+       |   |--    U-27102-PM02A                            MOT AC,COLD WTR CIRC PMP A,TIC
+       |       |
+       |       |---   U-27102-PM02A-LCS                        LCS, MOT AC,COLD WTR CIRC PMP A,TIC
+       |
+       |--    U-27102-P02B                             COLD WTR CIRC PMP B,TIC
+       |   |
+       |   |--    271-PT-058108B                           TMTR PRS,SUC,COLD WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058108B                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058109B                           TMTR PRS,D/C,COLD WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058109B                          VLV BALL  2"-1/2" 300#, WATER
+       |   |
+       |   |--    271-PT-058110                            TMTR PRS,D/C,COLD WTR PMP
+       |   |   |
+       |   |   |---   271-VBB-058110                           VLV BALL  2"-1/2" 300#, WATER
+       |   |   |---   271-ZT-058110A                           TMTR POSN,PRS TMTR
+       |   |   |---   271-ZT-058110B                           TMTR POSN,PRS TMTR
+       |   |
+       |   |---   271-S-004                                FLTR YTYPE,SUC,COLD WTR PMP
+       |   |--    271-TT-058133                            TMTR TEMP,D/C,COLD WTR CIRC PMP
+       |   |   |
+       |   |   |---   271-TE-058133                            ELEM TEMP,TEMP TMTR
+       |   |   |---   271-TW-058133                            THRMWL,TEMP TMTR
+       |   |
+       |   |---   271-VBB-1020                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1023                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1095                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VBB-1124                             VLV BALL  3/4" 150#, WATER
+       |   |---   271-VC-1006                              VLV CHK,D/C,COLD WTR PMP
+       |   |---   271-VU-1017                              VLV BFLY,ISOL,SUC,COLD WTR PMP
+       |   |---   271-VU-1019                              VLV BFLY,ISOL,D/C,COLD WTR PMP
+       |   |--    U-27102-PM02B                            MOT AC,COLD WTR CIRC PMP B,TIC
+       |       |
+       |       |---   U-27102-PM02B-LCS                        LCS, MOT AC,COLD WTR CIRC PMP B,TIC
+       |
+       |--    U-27102-V01                              ARATRAP,COOLING COIL,GTG A
+       |   |
+       |   |---   271-LS-058101                            SWTCH LVL,ARATRAP
+       |   |---   271-VBB-1079                             VLV BALL  3/4" 150#, WATER
+       |
+       |--    U-27102-V02                              ARATRAP,COOLING COIL,GTG B
+       |   |
+       |   |---   271-LS-058102                            SWTCH LVL,ARATRAP
+       |   |---   271-VBB-1081                             VLV BALL  3/4" 150#, WATER
+       |
+       |--    U-27102-V03                              ARATRAP,COOLING COIL,GTG C
+       |   |
+       |   |---   271-LS-058103                            SWTCH LVL,ARATRAP
+       |   |---   271-VBB-1083                             VLV BALL  3/4" 150#, WATER
+       |
+       |--    U-27102-V04                              ARATRAP,COOLING COIL,GTG D
+       |   |
+       |   |---   271-LS-058104                            SWTCH LVL,ARATRAP
+       |   |---   271-VBB-1085                             VLV BALL  3/4" 150#, WATER
+       |
+       |--    U-27102-V05                              ARATRAP,COOLING COIL,GTG E
+       |   |
+       |   |---   271-LS-058105                            SWTCH LVL,ARATRAP
+       |   |---   271-VBB-1087                             VLV BALL  3/4" 150#, WATER
+       |
+       |--    U-27102-V09                              LIQUID RECEIVER,TIC
+           |
+           |---   271-PG-058107                            IND PRS,LIQUID RCVR
+           |---   271-PG-058108                            IND PRS,LIQUID RCVR
+           |---   271-PS-058107                            SWTCH PRS,LIQUID RCVR
+           |---   271-PSV-058110                           VLV PSV GEN,LIQUID RCVR
+           |---   271-PSV-058111                           VLV PSV GEN,LIQUID RCVR
+           |--    271-PT-058132                            TMTR PRS,LIQUID RCVR
+           |   |
+           |   |---   271-VBB-058132                           VLV BALL  2"-1/2" 300#, R-134a
+           |
+           |---   271-VBB-1001                             VLV BALL  3/4" 150#, WATER
+           |---   271-VBB-1002                             VLV BALL  3/4" 150#, WATER
+           |---   271-VBB-1005                             VLV BALL  3/4" 150#, WATER
+           |---   271-VBB-1006                             VLV BALL  3/4" 150#, WATER
+           |---   271-VO-1001                              VLV GLB 6",LIQUID RCVR
+           |---   271-VO-1033                              VLV GLB 6",LIQUID RCVR
+           |---   271-VO-1065                              VLV GLB 6",LIQUID RCVR
+           |---   271-VO-1122                              VLV CTRL 3WAY,LIQUID RCVR
+           |---   271-VO-1135                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1153                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1265                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1266                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1267                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1290                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VO-1291                              VLV GLOBE  3/4" 300#, R134a
+           |---   271-VU-1045                              VLV BFLY,ISOL,LIQUID RECIEVER

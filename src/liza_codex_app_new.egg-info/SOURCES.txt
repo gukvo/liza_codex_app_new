@@ -8,4 +8,7 @@ src/liza_codex_app_new.egg-info/dependency_links.txt
 src/liza_codex_app_new.egg-info/entry_points.txt
 src/liza_codex_app_new.egg-info/requires.txt
 src/liza_codex_app_new.egg-info/top_level.txt
+src/liza_codex_app_new/static/app.js
+src/liza_codex_app_new/static/styles.css
+src/liza_codex_app_new/templates/index.html
 tests/test_app.py
